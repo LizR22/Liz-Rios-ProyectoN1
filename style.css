@@ -1,0 +1,71 @@
+body{
+    background: linear-gradient(to right, rgb(234, 178, 189), lavender);
+}
+
+h1{
+    color:rgb(168, 103, 113);
+text-align:center;
+font-size:40px;
+}
+
+p{
+    color:#aa6775;
+    font-size:25px;
+}
+
+.Navegador{
+    background-color: #dcaab5;
+    border: solid 3px #d1559f;
+}
+
+.Navegador a{
+    text-decoration: none;
+}
+
+.picture{
+    border:solid 3px black;
+}
+
+button:hover {
+background-color: #b97d8a;
+transform:scale(1.1);
+filter:brightness(120%)
+
+}
+.picture2{
+    display: block;
+    margin: auto;
+    width: 500px;
+
+}
+
+.caja{
+    background-color: rgb(230, 171, 181);
+        padding:10px;
+        border: 6px solid rgb(239, 205, 210);
+        margin:auto;
+        width:600px;
+        display: block;
+
+}
+ .caja:hover{
+  transform: scale(1.1);
+  box-shadow: 0 10px 25px rgb(184, 49, 71);
+}
+
+.lr{
+    color:rgb(168, 103, 113);
+text-align:center;
+font-size:40px;
+}
+
+.lr {
+      color: rgb(150, 92, 102);
+  text-shadow: 0 0 10px rgb(169, 66, 83), 0 0 20px rgb(245, 152, 199);
+}
+.card1{
+    text-shadow: 0 0 10px grey;
+}
+.card2{
+    text-shadow: 0 0 10px gray;
+}
